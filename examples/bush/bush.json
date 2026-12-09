@@ -1,0 +1,123 @@
+{
+  "n_iterations": 120,
+  "root_start": [
+    0,
+    0,
+    0
+  ],
+  "root_end": [
+    0,
+    0,
+    10
+  ],
+  "root_thickness": 5,
+  "min_branch_thickness": 1,
+  "max_branch_thickness": 3,
+  "domain_size": [
+    20,
+    20,
+    60
+  ],
+  "domain_pixels": [
+    128,
+    128,
+    384
+  ],
+  "buffer_layer": 0,
+  "radius_of_influence": 100,
+  "kill_distance": 1,
+  "step_size": 2,
+  "grav_alpha": 0.1,
+  "horizontal_forcing": 0.6,
+  "k_grav": 0,
+  "k_horizontal": 0,
+  "anti_fan": true,
+  "crown_type": "S",
+  "n_points": 350,
+  "cyl_z_range": [
+    0,
+    30
+  ],
+  "cyl_r_inner": 5,
+  "cyl_r_outer": 10,
+  "ell_mean": [
+    0,
+    0,
+    30
+  ],
+  "ell_cov": [
+    [
+      400,
+      0,
+      0
+    ],
+    [
+      0,
+      400,
+      0
+    ],
+    [
+      0,
+      0,
+      3600
+    ]
+  ],
+  "ell_t": [
+    20,
+    20,
+    1
+  ],
+  "ell_r": 20,
+  "cub_x_range": [
+    -8,
+    8
+  ],
+  "cub_y_range": [
+    -8,
+    8
+  ],
+  "cub_z_range": [
+    0,
+    30
+  ],
+  "cone_z_range": [
+    0,
+    30
+  ],
+  "cone_r_top": 2,
+  "cone_r_bottom": 10,
+  "sph_center": [
+    0,
+    0,
+    14
+  ],
+  "sph_r_inner": 0,
+  "sph_r_outer": 9.5,
+  "lay_radius": 10,
+  "lay_depth": 4,
+  "lay_sd": 1.5,
+  "taproot_style": true,
+  "taproot_max_dev": [
+    3,
+    3
+  ],
+  "taproot_divisions": 15,
+  "taproot_slope": 0.03,
+  "output_dir": "output",
+  "file_name": "bush",
+  "config_file_name": "bush_config",
+  "save_txt": false,
+  "save_h5": false,
+  "save_config_txt": false,
+  "h5_dtype": "float64",
+  "h5_compress": false,
+  "legacy_axis_order": false,
+  "volume_threshold": 1668356,
+  "allow_out_of_bounds": true,
+  "seed": 11,
+  "show_crown": false,
+  "show_report": false,
+  "show_result": false,
+  "show_angles": false,
+  "show_branching": false
+}
