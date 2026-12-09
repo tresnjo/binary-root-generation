@@ -34,14 +34,7 @@ The code can also be run without the interface, for example `python main.py -c e
 
 This chapter shows three examples of roots generated with the provided code. Each folder in `examples/` contains the settings as `.json`. Load it in the interface and run it to reproduce the exact root shown in the figure.
 
-![](examples/bush/bush.png)
-
-A bush like structure.
-
-![](examples/fibrous/fibrous.png)
-
-A fibrous root system reminiscent of grass roots.
-
-![](examples/taproot/taproot.png)
-
-A taproot structure with thick branches.
+| | | |
+|:-:|:-:|:-:|
+| ![Bush-like root](examples/bush/bush.png) | ![Fibrous root system](examples/fibrous/fibrous.png) | ![Taproot](examples/taproot/taproot.png) |
+| A bush like structure. | A fibrous root system reminiscent of grass roots. | A taproot structure with thick branches. |
